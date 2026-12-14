@@ -13,7 +13,7 @@ and a contact form.
 - Next.js (App Router) and TypeScript
 - Tailwind CSS v4
 - Motion for animation
-- Deployed on Vercel, with no database
+- Deployed on Vercel, with no database, no server code and no third-party services
 
 ## Run it locally
 
@@ -27,7 +27,7 @@ Then open http://localhost:3000. Other scripts: `npm run build`, `npm run lint`.
 ## Where things live
 
 ```
-src/app            page, layout, metadata, contact API route, social image
+src/app            page, layout, metadata, social image
 src/components     page sections and the case-study visuals
 src/lib/content.ts all the text: experience, stack, projects, services
 src/lib/screens.ts screenshots shown in the claims platform carousel
@@ -38,20 +38,12 @@ public/            profile photo and CV PDF
 To change the content, edit `src/lib/content.ts`. Nothing else needs touching
 for text changes.
 
-## Contact form
+## Contact
 
-The form posts to `/api/contact`, which sends mail through Resend. It needs
-two environment variables, set in Vercel under Settings, Environment Variables:
-
-```
-RESEND_API_KEY=
-CONTACT_TO=
-```
-
-`CONTACT_FROM` is optional. See `.env.example`. These are read on the server
-only and must never be given a `NEXT_PUBLIC_` prefix. If they are missing, the
-form falls back to opening the visitor's email app. The route also has a
-honeypot field and a simple per-IP rate limit.
+There is no contact form on purpose. The contact section is an "Email me" button
+(a `mailto:` link) and a "Copy address" button, plus LinkedIn and GitHub. An email
+button works for everyone, needs no third-party service or key, and cannot be
+filled with spam. The address lives in `src/lib/content.ts`.
 
 ## Screenshots
 

@@ -2,7 +2,7 @@
 
 My personal site, for recruiters and for freelance enquiries.
 
-Live: https://farrukhrasool-portfolio.vercel.app
+Live: https://farrukh-rasool-portfolio.vercel.app
 
 It covers my experience at Motive, Vistoria Systems, Educative and Speakfluent,
 three short case studies (with small interactive demos), my stack, side projects

@@ -122,14 +122,12 @@ export const projects: Project[] = [
     blurb: "A playable 3D game built with Three.js and React Three Fiber: camera, lights, a 3x3 grid and sphere and cube pieces.",
     tags: ["React", "Three.js", "R3F"],
     code: "https://github.com/farrukhras/3D-Tic-Tac-Toe-Game",
-    demo: "https://3-d-tic-tac-toe-game.vercel.app/",
   },
   {
     name: "E-commerce store with Stripe",
     blurb: "Cart and checkout with a Node/Express server that processes Stripe payments. Products load from the Fake Store API.",
     tags: ["React", "Node.js", "Stripe"],
     code: "https://github.com/farrukhras/E-Commerce-Store-with-Stripe-API",
-    demo: "https://e-commerce-store-with-stripe-api-integration.vercel.app/",
   },
   {
     name: "Image sharing app",

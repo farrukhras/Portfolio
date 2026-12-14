@@ -51,6 +51,7 @@ const studies: Study[] = [
       "Fleets need to control who can see sensitive incidents and who can act on them: tighter visibility for confidential events, and a single broad coaching permission that could not separate analysts from field teams.",
     did: [
       "Confidential Safety Events: permission-aware filters, lock indicators, banners and counts across reports, the fleet map, event pages and summaries, plus a separate permission to download confidential media.",
+      "Driver-Facing Privacy Mode: replaced legacy privacy-mode logic with user-based permission checks.",
       "Coaching permissions: replaced one broad permission with role-specific ones, centralised the access logic in one service, and added tooltips that explain why an action is unavailable.",
       "Wrote the technical design, released behind feature flags with a backend backfill so existing fleets kept their access, and documented the permission combinations for other teams and support.",
     ],

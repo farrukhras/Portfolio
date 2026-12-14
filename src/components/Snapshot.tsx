@@ -4,7 +4,7 @@ import { motion } from "motion/react";
 const rows: [string, string][] = [
   ["Now", "Software Engineer (L4), Motive"],
   ["Before", "Technical Lead, Vistoria Systems"],
-  ["Focus", "Permissions, reliability, full-stack delivery"],
+  ["Focus", "AI safety features, permissions, reliability"],
   ["Based", "Lahore, Pakistan"],
   ["Open to", "Full-time roles, select freelance projects"],
 ];

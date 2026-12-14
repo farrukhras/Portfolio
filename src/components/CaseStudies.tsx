@@ -1,5 +1,7 @@
 import type { ReactNode } from "react";
 import { Reveal, SectionHeading } from "./ui";
+import { FatigueGrouping } from "./visuals/FatigueGrouping";
+import { SettingsDiagram } from "./visuals/SettingsDiagram";
 import { LambdaDiagram } from "./visuals/LambdaDiagram";
 import { PrivacyDemo } from "./visuals/PrivacyDemo";
 import { ClaimsPipeline } from "./visuals/ClaimsPipeline";
@@ -17,6 +19,45 @@ type Study = {
 
 const studies: Study[] = [
   {
+    tag: "AI safety · Angular",
+    title: "AI Driver Fatigue Index",
+    problem:
+      "Fatigue signals such as microsleep and yawning arrived as separate events. Fleet managers saw fragments instead of one picture of a tired driver, and had little control over when drivers got in-cab alerts.",
+    did: [
+      "Led the frontend, starting with alert settings at company, group and vehicle level.",
+      "Built an event view that groups the sub-events under one fatigue event, with recent driving history on the card.",
+      "Added an opt-in for microsleep-only alerts and audit-log support for settings changes.",
+    ],
+    result: "Shipped to production. After launch I fixed edge cases in severity labels, clip timestamps on grouped events and coaching-status failures.",
+    visual: <FatigueGrouping />,
+  },
+  {
+    tag: "API design · Angular + Rails",
+    title: "Settings that describe themselves",
+    problem:
+      "Every new AI behavior needed hand-built settings screens. Onboarding one touched many frontend files and repeated a lot of code.",
+    did: [
+      "Wrote the technical design so the settings API describes itself: each behavior returns its own type, display template, labels and gating flags.",
+      "One frontend file now formats values by type, with locale fallback to English, while older behaviors keep their existing response shape.",
+      "Shipped the implementation and used it to onboard new behaviors.",
+    ],
+    result: "A new behavior needs no frontend settings changes.",
+    visual: <SettingsDiagram />,
+  },
+  {
+    tag: "Permissions · Angular + Rails",
+    title: "Who can see and do what",
+    problem:
+      "Fleets need to control who can see sensitive incidents and who can act on them: tighter visibility for confidential events, and a single broad coaching permission that could not separate analysts from field teams.",
+    did: [
+      "Confidential Safety Events: permission-aware filters, lock indicators, banners and counts across reports, the fleet map, event pages and summaries, plus a separate permission to download confidential media.",
+      "Coaching permissions: replaced one broad permission with role-specific ones, centralised the access logic in one service, and added tooltips that explain why an action is unavailable.",
+      "Wrote the technical design, released behind feature flags with a backend backfill so existing fleets kept their access, and documented the permission combinations for other teams and support.",
+    ],
+    result: "Analysts and field teams can hold separate rights, confidential events stay hidden everywhere they should, and existing fleets saw no change by default.",
+    visual: <PrivacyDemo />,
+  },
+  {
     tag: "Reliability · AWS",
     title: "The Lambda that kept failing",
     problem:
@@ -28,19 +69,6 @@ const studies: Study[] = [
     ],
     result: "A bad message now causes 5 errors instead of ~180, and no longer takes healthy messages down.",
     visual: <LambdaDiagram />,
-  },
-  {
-    tag: "Permissions · Angular + Rails",
-    title: "Confidential Safety Events",
-    problem:
-      "Some safety events and their video must be visible only to people with the right permission, everywhere the product shows them.",
-    did: [
-      "Restricted confidential events and video requests across lists, maps, timelines and reports.",
-      "Fixed a bug where the confidential flag was lost on sub-events after a refresh.",
-      "Replaced legacy privacy-mode logic with user-based permission checks, rolled out behind independent feature flags.",
-    ],
-    result: "One consistent rule for who sees what, shipped without changing default behaviour for everyone else.",
-    visual: <PrivacyDemo />,
   },
   {
     tag: "Platform · Laravel + React",
@@ -73,7 +101,7 @@ export function CaseStudies() {
               Problems I&apos;ve <span className="text-grad">actually</span> solved
             </>
           }
-          text="Three pieces of work, with the part that was hard. Poke at the diagrams."
+          text="Five pieces of work, with the part that was hard. Poke at the diagrams."
         />
 
         <div className="mt-16 space-y-24">

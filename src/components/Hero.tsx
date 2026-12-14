@@ -32,7 +32,8 @@ export function Hero() {
           </motion.h1>
 
           <motion.p {...fade(0.25)} className="mt-8 max-w-xl text-lg leading-relaxed text-muted">
-            I work across Angular, Rails, React, Next.js and AWS at Motive, and previously led the
+            At Motive I build AI-powered safety features for commercial fleets, owning the work from the
+            API contract and data backfill to the admin screens fleet managers use. Before that I led the
             technical side of a medical claims and finance platform at Vistoria. Based in {site.location},
             working with teams across the US, Canada and India.
           </motion.p>

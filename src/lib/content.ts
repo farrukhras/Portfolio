@@ -7,7 +7,7 @@ export const site = {
   cv: "/Farrukh_Rasool_CV.pdf",
   location: "Lahore, Pakistan",
   description:
-    "Full-stack engineer (Angular, Ruby on Rails, React, Next.js, AWS) building safety-critical software for 2M+ users at Motive. Previously technical lead on a medical claims and finance platform. Open to full-time roles and freelance projects.",
+    "Full-stack engineer (Angular, Ruby on Rails, React, Next.js, AWS) building AI-powered safety features for commercial fleets at Motive. Previously technical lead on a medical claims and finance platform. Open to full-time roles and freelance projects.",
 };
 
 export const stats = [
@@ -33,14 +33,16 @@ export const experience: Job[] = [
     period: "Dec 2024 – Present",
     place: "Lahore, Pakistan",
     points: [
-      "Own fleet-safety features end to end across Angular, Ruby on Rails and AWS, turning PRDs and designs into feature-flagged releases.",
-      "Delivered Confidential Safety Events and replaced legacy privacy-mode logic with user-based permission checks.",
-      "Built server-driven event-detail layouts in the Rails API so the mobile Fleet App renders new safety event types with no app release.",
-      "Root-caused a recurring AWS Lambda failure and cut a bad message's blast radius from ~180 errors to 5.",
-      "Cut a safety test-automation suite from ~14.5 to ~8.5 minutes (~40%).",
-      "On-call for production escalations, writing RCAs and reverting faulty changes. Code reviews and sprint planning with teams across the US, Canada, India and Pakistan.",
+      "Own AI-powered safety features for commercial fleets end to end, from the API contract and data backfill to the admin screens fleet managers use, across Angular, Rails and AWS.",
+      "Led the frontend of the AI Driver Fatigue Index: alert settings at company, group and vehicle level, and an event view that groups microsleep and yawning signals into one fatigue event.",
+      "Replaced one broad coaching permission with role-specific ones. Wrote the design and shipped it behind a feature flag with a backend backfill, so existing fleets kept their access.",
+      "Built the frontend for Confidential Safety Events across reports, the fleet map, event pages and summaries, including a separate permission to download confidential media.",
+      "Designed API-driven behavior settings: each AI behavior describes its own type, labels and flags, so a new behavior needs no frontend settings work.",
+      "Fixed duplicate and missing alerts across email, SMS and WhatsApp, and root-caused a recurring AWS Lambda failure, cutting a bad message's blast radius from ~180 errors to 5.",
+      "Cut a safety test-automation suite from ~14.5 to ~8.5 minutes (~40%) and wrote API and browser tests for AI safety events.",
+      "On-call for frontend and backend, with written root cause analyses and handoffs, plus code reviews and sprint planning with teams across the US, Canada, India and Pakistan.",
     ],
-    tech: ["Angular", "Ruby on Rails", "AWS Lambda", "SQS", "Statsig", "Datadog"],
+    tech: ["Angular", "TypeScript", "Ruby on Rails", "PostgreSQL", "AWS Lambda", "SQS", "Statsig", "Datadog"],
   },
   {
     company: "Vistoria Systems",
@@ -87,7 +89,7 @@ export const stack = [
   },
   {
     title: "Backend & cloud",
-    items: ["Ruby on Rails", "Laravel", "Node.js", "Express", "REST APIs", "AWS Lambda", "SQS", "S3", "MySQL", "MongoDB", "Supabase"],
+    items: ["Ruby on Rails", "Laravel", "Node.js", "Express", "REST APIs", "AWS Lambda", "SQS", "S3", "PostgreSQL", "MySQL", "MongoDB", "Supabase"],
   },
   {
     title: "Languages",
@@ -95,7 +97,7 @@ export const stack = [
   },
   {
     title: "How I work",
-    items: ["Feature flags (Statsig)", "Datadog", "On-call & incident response", "Root-cause analysis", "Code review", "Agile / Scrum", "Figma", "Git"],
+    items: ["Technical design docs", "Feature flags (Statsig)", "Datadog", "Snowflake", "On-call & incident response", "Root-cause analysis", "Code review", "Agile / Scrum", "Figma", "Git"],
   },
 ];
 

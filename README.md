@@ -1,6 +1,6 @@
 # Farrukh Rasool, portfolio
 
-Personal site: https://farrukh-rasool-portfolio.vercel.app
+Personal site: https://portfolio-psi-eight-m0y2sggj0n.vercel.app
 
 Built with Next.js (App Router), TypeScript, Tailwind CSS and Motion.
 

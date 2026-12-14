@@ -1,5 +1,5 @@
 export const site = {
-  url: "https://farrukh-rasool-portfolio.vercel.app",
+  url: "https://portfolio-psi-eight-m0y2sggj0n.vercel.app",
   name: "Farrukh Rasool",
   email: "farrukhrasool112@gmail.com",
   github: "https://github.com/farrukhras",
